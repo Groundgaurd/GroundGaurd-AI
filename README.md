@@ -1,7 +1,7 @@
  # GroundGaurd-AI
 AI-based groundwater depletion risk and early-warning system
 ## Team
-- Rajeswari Saladi — Team Member — Research & Documentation
+- Rajeswari Saladi — GitHub: @RajeswariSaladi - Team Member — Research & Documentation
 - Jashmitha Settipalli — Team Member — Research & Documentation
 ## Data Sources
 - Central Ground Water Board (CGWB)
