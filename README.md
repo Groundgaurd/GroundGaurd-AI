@@ -2,7 +2,7 @@
 AI-based groundwater depletion risk and early-warning system
 ## Team
 - Rajeswari Saladi — GitHub: @RajeswariSaladi - Team Member — Research & Documentation
-- Jashmitha Settipalli — Team Member — Research & Documentation
+- Jashmitha Settipalli — Team Member — GitHub: @Jashmitha7 - Research & Documentation
 ## Data Sources
 - Central Ground Water Board (CGWB)
 - India-WRIS
